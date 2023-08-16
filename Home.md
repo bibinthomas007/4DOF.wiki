@@ -16,12 +16,15 @@ sudo apt-get install ros-noetic-rosserial-arduino
 sudo apt-get install ros-noetic-rosserial
 
 ###now we have installed the necessary packages
-####In arduino IDE add ros_lib library. click to the "Sketch" menu and then Include Library > Manage Libraries. search for Rosserial arduino library and install it.(If showing any error also search for rosserial arduino library in google and download the latest zip file for the library and add it to the IDE by going to Manage Libraries and add a Zip file.
+
+####Install arduino IDE and add ros_lib library. 
+
+>click to the "Sketch" menu, and then Include Library > Manage Libraries. search for Rosserial arduino library and install it.(If showing any error also search for rosserial arduino library in google and download the latest zip file for the library and add it to the IDE by going to Manage Libraries and add a Zip file.
 
 
-### ~/sketchbook/libraries is the location of the arduino libraries folder.
+### ~/snap/arduino/85/Arduino/libraries is the location of the arduino libraries folder in my case. Insall the required library for arduino
 
-$ rosrun rosserial_arduino make_libraries.py  ~/sketchbook/libraries
+$ rosrun rosserial_arduino make_libraries.py  ~/snap/arduino/85/Arduino/libraries
 
 
 
@@ -54,7 +57,13 @@ Port name will be displayes
 $ sudo chmod a+rw /dev/ttyUSB0 (Give the port name)
 Try again
 
-CODE FOR ARDUINO
+
+
+
+#CODE FOR ARDUINO
+
+
+
 
 /*
  * rosserial Servo Control Example
