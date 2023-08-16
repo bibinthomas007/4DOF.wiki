@@ -1,5 +1,5 @@
 
-## Referance
+### Referance
 
 https://wiki.ros.org/rosserial_arduino/Tutorials/Arduino%20IDE%20Setup
 
@@ -7,19 +7,19 @@ using UART Arduino will be a full fledged ROS node which can directly publish an
 
 
 
-## make use ROS directly with the Arduino IDE (Installing from Binary code given below)
+### make use ROS directly with the Arduino IDE (Installing from Binary code given below)
 
 sudo apt-get install ros-noetic-rosserial-arduino
 
- rosserial provides a ROS communication protocol that works over your Arduino's UART
+### rosserial provides a ROS communication protocol that works over your Arduino's UART
 
 sudo apt-get install ros-noetic-rosserial
 
-#now we have installed the necessary packages
-#In arduino IDE add ros_lib library. click to the "Sketch" menu and then Include Library > Manage Libraries. search for Rosserial arduino library and install it.(If showing any error also search for rosserial arduino library in google and download the latest zip file for the library and add it to the IDE by going to Manage Libraries and add a Zip file.
+###now we have installed the necessary packages
+####In arduino IDE add ros_lib library. click to the "Sketch" menu and then Include Library > Manage Libraries. search for Rosserial arduino library and install it.(If showing any error also search for rosserial arduino library in google and download the latest zip file for the library and add it to the IDE by going to Manage Libraries and add a Zip file.
 
 
-# ~/sketchbook/libraries is the location of the arduion libraries folder.
+### ~/sketchbook/libraries is the location of the arduino libraries folder.
 
 $ rosrun rosserial_arduino make_libraries.py  ~/sketchbook/libraries
 
