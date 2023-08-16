@@ -37,7 +37,7 @@ $ sudo usermod -a -G dialout user
 
 $ roscore
 
-# in another terminal to know the port number
+### in another terminal to know the port number
 
 $ dmesg |grep "ch341-uart converter now"|tail -1 | grep -o  ttyUSB[0-9]
 
@@ -60,7 +60,7 @@ Try again
 
 
 
-#CODE FOR ARDUINO
+# CODE FOR ARDUINO
 
 
 
