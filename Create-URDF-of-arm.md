@@ -20,5 +20,12 @@ If cobine option is grayed out, it means the conditions aren't met to use the fe
 3) Give limits to joints if needed using advanced mate option
 4) Go to export as urdf from file
 5) Give the links in a hirarchical order.
+6) After giving preview and export a window will open, minimize it
+7) Make a point in the base of the robot arm using the geometry referance option in assambly. Move the created point to above the orgin_global to use the point as the global co-ordinate point.
+8) Use only x and y axis for giving drirections when editing the orgin_global.
+     x-axis have to be forward and y direction is given in way such that z-axis is in upward direction according to naming convention.
+
+
+
 
 
