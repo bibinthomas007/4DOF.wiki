@@ -13,4 +13,12 @@ If you're trying to combine surfaces, you'll need to use the "Knit" feature inst
 
 If cobine option is grayed out, it means the conditions aren't met to use the feature.]
 
+##Main steps
+
+1) After making each of the link as a solid body assamble it.
+2) Each revalute joint should have an concentric and a coincidient mate.
+3) Give limits to joints if needed using advanced mate option
+4) Go to export as urdf from file
+5) Give the links in a hirarchical order.
+
 
