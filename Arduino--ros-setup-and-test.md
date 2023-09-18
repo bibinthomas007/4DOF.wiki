@@ -22,6 +22,26 @@ sudo apt-get install ros-noetic-rosserial
 >click to the "Sketch" menu, and then Include Library > Manage Libraries. search for Rosserial arduino library and install it.(If showing any error also search for rosserial arduino library in google and download the latest zip file for the library and add it to the IDE by going to Manage Libraries and add a Zip file.
 
 
+##Install ros_lib into the Arduino Environment( from the official page)
+[The preceding installation steps created the necessary libraries, now the following will create the ros_lib folder that the Arduino build environment needs to enable Arduino programs to interact with ROS.
+
+In the steps below, <sketchbook> is the directory where the Linux Arduino environment saves your sketches. Typically this is a directory called sketchbook or Arduino in your home directory. e.g cd ~/Arduino/libraries
+
+Alternately, you can install into a Windows Arduino environment.
+
+Ros_lib installation instructions are different for groovy source (catkin) than for earlier (rosbuild) or binary releases. Be sure you've selected the correct build system above to see appropriate instructions - catkin for a groovy source build, rosbuild otherwise.
+
+
+Note: you have to delete libraries/ros_lib, if present, in order to regenerate as its existence causes an error. "rosrun rosserial_arduino make_libraries.py" creates the ros_lib directory.
+
+
+  cd <sketchbook>/libraries
+  rm -rf ros_lib
+  rosrun rosserial_arduino make_libraries.py
+
+]
+
+
 ### ~/snap/arduino/85/Arduino/libraries is the location of the arduino libraries folder in my case. Insall the required library for arduino
 
 $ rosrun rosserial_arduino make_libraries.py  ~/snap/arduino/85/Arduino/libraries
