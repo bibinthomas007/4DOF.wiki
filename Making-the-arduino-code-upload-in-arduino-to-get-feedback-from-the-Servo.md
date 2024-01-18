@@ -1,6 +1,7 @@
 # Installed arduino ide and installed ros_lib from the terminal.
 
 by using
+
 rosrun rosserial_arduino make_libraries.py ~/snap/arduino/85/Arduino/libraries
 
 
