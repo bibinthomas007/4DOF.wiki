@@ -34,7 +34,7 @@ $ rosrun rosserial_arduino make_libraries.py  ~/snap/arduino/85/Arduino/librarie
 #Add the user too the dialout group
 
 $ sudo usermod -a -G dialout user
-
+eg: sudo usermod -a -G dialout creator
 
 
 
