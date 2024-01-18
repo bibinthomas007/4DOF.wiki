@@ -1,4 +1,9 @@
 # Installed arduino ide and installed ros_lib from the terminal.
+
+by using
+rosrun rosserial_arduino make_libraries.py ~/snap/arduino/85/Arduino/libraries
+
+
 # Adding Custom Messages(Generating Message Header File)
 
 rosrun rosserial_client make_library.py path_to_libraries your_message_package
